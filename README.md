@@ -37,8 +37,9 @@ ai-skills/
 ### Desktop skills (Claude.ai)
 
 <!-- List desktop skills here with one-line descriptions -->
+- [independent-thinking-coach](./desktop/independent-thinking-coach/) — daily critical thinking practice
+- [interview-coach](./desktop/interview-coach/) — coding interview coach
 
-- _(none yet)_
 
 ### Terminal skills (Claude Code)
 
